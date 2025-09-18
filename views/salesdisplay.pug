@@ -1,0 +1,31 @@
+doctype html
+head
+  meta(charset='UTF-8')
+  meta(name='viewport' content='width=device-width, initial-scale=1')
+  title Sales
+  link(rel='stylesheet' href='css/style2.css')
+table#salesTable(aria-label='Sales Table')
+  caption Sales Display
+  thead
+    tr
+      th sale Id
+      th sale Date
+      th customer Name
+      th product Sold
+      th Sales Agent 
+      th Quantity 
+      th Price 
+  tbody
+    if sales.length 
+      each sale in sales
+        tr
+          td #{sale.saleId}
+          td #{sale.saleDate}
+          td #{sale.customerName}
+          td #{sale.productSold}
+          td #{sale.salesAgent.fullName}
+          td #{sale.quantity}
+          td #{sale.price}
+
+
+script(src='../public/js/userDisplay.js')

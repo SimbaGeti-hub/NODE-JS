@@ -1,0 +1,17 @@
+doctype html
+head
+  meta(charset='UTF-8')
+  title Sales Registration
+  link(rel='stylesheet' href='css/salesRegistration.css')
+h2 Sales Registration
+form#salesForm
+  label(for='salesAgent') Sales Agent:
+  select#salesAgent(name='salesAgent' required='')
+    option(value='') Select Sales Agent
+  label(for='stockItem') Stock Item:
+  select#stockItem(name='stockItem' required='')
+    option(value='') Select Stock Item
+  label(for='quantitySold') Quantity Sold:
+  input#quantitySold(name='quantitySold' type='number' min='1' required='')
+  button(type='submit') Register Sale
+script(src='../public/js/salesRegistration.js')

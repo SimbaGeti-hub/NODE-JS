@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>User Registration</title>
+  <link rel="stylesheet" href="user.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>User Registration</h1>
+    <form id="userForm" novalidate>
+      <div class="form-group">
+        <label for="userName">Full Name</label>
+        <input type="text" id="userName" name="userName" required />
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="userEmail">Email</label>
+        <input type="email" id="userEmail" name="userEmail" required />
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="userPassword">Password</label>
+        <input type="password" id="userPassword" name="userPassword" minlength="6" required />
+        <span class="error-msg">Minimum 6 characters</span>
+      </div>
+      <div class="form-group">
+        <label for="userRole">Role</label>
+        <select id="userRole" name="userRole" required>
+          <option value="">Select Role</option>
+          <option value="Employee">Employee</option>
+          <option value="Customer">Customer</option>
+          <option value="Visitor">Visitor</option>
+        </select>
+        <span class="error-msg"></span>
+      </div>
+      <button type="submit" id="submitBtn">Register User</button>
+      <button type="button" id="cancelEditBtn" class="hidden">Cancel Edit</button>
+    </form>
+
+    <section class="table-section">
+      <h2>Registered Users</h2>
+      <table id="userTable">
+        <thead>
+          <tr>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Registered users appear here -->
+        </tbody>
+      </table>
+    </section>
+  </div>
+  <script src="user.js"></script>
+</body>
+</html>

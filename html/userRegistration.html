@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>User Registration</title>
+  <link rel="stylesheet" href="../public/css/userRegistration.css" />
+</head>
+<body>
+
+  <h2>User Registration</h2>
+
+  <form id="userForm">
+    <label for="fullname">Full Name:</label>
+    <input id="fullname" name="fullname" type="text" required />
+    
+    <label for="phone">Phone Number:</label>
+    <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" placeholder="0123456789" required />
+    
+    <label for="role">Role:</label>
+    <select id="role" name="role" required>
+      <option value="">Select role</option>
+      <option value="agent">Sales Agent</option>
+      <option value="manager">Manager</option>
+    </select>
+    
+    <button type="submit">Register User</button>
+  </form>
+
+  <script src="../public/js/userReistration.js"></script>
+  
+</body>
+</html>

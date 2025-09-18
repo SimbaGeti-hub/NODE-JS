@@ -1,0 +1,38 @@
+extends layout.pug 
+
+block content 
+  include sidebar.pug 
+  .container
+    h1 Manager &amp; Sales Agent Registration
+    form#userForm(action='/manager' method='post')
+      .form-group
+        label(for='fullName') Full Name
+        input#fullName(type='text' name='fullName' required='')
+        span.error-msg Please enter full name
+      .form-group
+        label(for='email') Email Address
+        input#email(type='email' name='email' required='')
+        span.error-msg Please enter a valid email
+      .form-group
+        label(for='password') password
+        input#phone(type='password' name='password'  required='')
+        span.error-msg password should be strong
+      .form-group
+        label(for='role') Role
+        select#role(name='role' required='')
+          option(value='' selected='' disabled='') Select Role
+          option(value='Manager') Manager
+          option(value='Sales Agent') Sales Agent
+        span.error-msg Please select a role
+      button(type='submit') Register
+    section.table-section
+      h2 Registered Users
+      table#usersTable
+        thead
+          tr
+            th Full Name
+            th Email
+            th Phone
+            th Role
+        tbody
+          // Registered users appear here

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stock Registration</title>
+  <link rel="stylesheet" href="../public/css/stockRegistration.css" />
+</head>
+<body>
+
+  <h2>Stock Registration</h2>
+
+  <form id="stockForm">
+    <label for="stockType">Stock Type:</label>
+    <input id="stockType" name="stockType" type="text" required />
+    
+    <label for="quantity">Quantity:</label>
+    <input id="quantity" name="quantity" type="number" min="1" required />
+    
+    <button type="submit">Add Stock</button>
+  </form>
+
+  <script src="../public/js/stockRegistration.js"></script>
+  
+</body>
+</html>

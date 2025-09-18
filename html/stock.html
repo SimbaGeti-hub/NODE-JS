@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stock Registration</title>
+  <link rel="stylesheet" href="../public/css/stock.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Stock Registration</h1>
+    <form id="stockForm" novalidate>
+      <div class="form-group">
+        <label for="stockName">Stock Name</label>
+        <input type="text" id="stockName" name="stockName" required />
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="stockCategory">Category</label>
+        <input type="text" id="stockCategory" name="stockCategory" required />
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="stockQuantity">Quantity</label>
+        <input type="number" id="stockQuantity" name="stockQuantity" min="1" required />
+        <span class="error-msg">Quantity must be a positive number</span>
+      </div>
+      <div class="form-group">
+        <label for="stockPrice">Unit Price (USD)</label>
+        <input type="number" id="stockPrice" name="stockPrice" min="0.01" step="0.01" required />
+        <span class="error-msg">Price must be positive</span>
+      </div>
+      <button type="submit" id="submitBtn">Register Stock</button>
+      <button type="button" id="cancelEditBtn" class="hidden">Cancel Edit</button>
+    </form>
+
+    <section class="table-section">
+      <h2>Registered Stocks</h2>
+      <table id="stockTable">
+        <thead>
+          <tr>
+            <th>Stock Name</th>
+            <th>Category</th>
+            <th>Quantity</th>
+            <th>Unit Price (USD)</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Registered stocks appear here -->
+        </tbody>
+      </table>
+    </section>
+  </div>
+  <script src="stock.js"></script>
+</body>
+</html>

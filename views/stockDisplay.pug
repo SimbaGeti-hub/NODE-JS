@@ -1,0 +1,31 @@
+doctype html
+head
+  meta(charset='UTF-8')
+  meta(name='viewport' content='width=device-width, initial-scale=1')
+  title Stock
+  link(rel='stylesheet' href='css/style2.css')
+table#stockTable(aria-label='Stock Table')
+  caption Stock Display
+  thead
+    tr
+      th Item Name
+      th Category
+      th Quantity
+      th Unit Price
+      th Update
+      th Delete
+  tbody
+    if items.length 
+      each item in items 
+        tr
+          td #{item.itemName}
+          td #{item.category}
+          td #{item.quantity}
+          td #{item.unitPrice} 
+          td
+            a.btn.btn.warning(href=`/editstock/${item._id}`) Edit
+          td
+            form(action="/deletestock", method="post") 
+              input(type="hidden" name='id' value=item._id)
+              button.btn.btn-danger.btn-block(type='submit') Delete
+script(src='../public/js/stockDisplay.js')

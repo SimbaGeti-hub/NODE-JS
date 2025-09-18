@@ -1,0 +1,22 @@
+doctype html
+head
+  meta(charset='UTF-8')
+  meta(name='viewport' content='width=device-width, initial-scale=1')
+  title Users
+  link(rel='stylesheet' href='css/style2.css')
+table#usersTable(aria-label='Users Table')
+  caption Users Display
+  thead
+    tr
+      th Name
+      th Email
+      th Role
+  tbody
+    if users.length 
+      each user in users
+        tr
+          td #{user.fullName}
+          td #{user.email}
+          td #{user.role}
+
+script(src='../public/js/userDisplay.js')

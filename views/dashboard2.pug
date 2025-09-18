@@ -1,0 +1,53 @@
+extends layout 
+
+block content 
+
+    section.card-container
+      h3.main--title(tabindex='0') Today&apos;s Data
+      .card-wrapper
+        .payment-card.light-red
+          .card-header
+            .amount
+              span.title Daily Sales
+              span#dailySales.amount-value $0
+            i.fas.fa-dollar-sign.icon
+        .payment-card.light-purple
+          .card-header
+            .amount
+              span.title Products
+              span#totalProducts.amount-value 0
+            i.fas.fa-box.icon.dark-purple
+        .payment-card.light-green
+          .card-header
+            .amount
+              span.title Customers
+              span#totalCustomers.amount-value 0
+            i.fas.fa-users.icon.dark-green
+        .payment-card.light-blue
+          .card-header
+            .amount
+              span.title Supplied Goods
+              span#suppliedGoods.amount-value 0
+            i.fas.fa-truck.icon.dark-blue
+    section.tabular-wrapper.analytics-wrapper
+      h3.main-title Analytics
+      .analytics-grid(role='region' aria-label='Analytics Charts')
+        section.analytics-card(aria-label='Monthly Sales Chart')
+          h5 Monthly Sales
+          canvas#salesChart
+        section.analytics-card(aria-label='Most Bought Items Chart')
+          h5 Most Bought Items
+          canvas#itemsPie
+    br
+    br
+    section.stock-status-section
+      h3 Product Stock Overview
+      table.stock-table
+        thead
+          tr
+            th Product Name
+            th Quantity in Stock
+            th Status
+        tbody#stockTableBody
+          // Filled dynamically by JS
+  script(src='js/dashboard.js')

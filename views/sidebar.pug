@@ -1,0 +1,47 @@
+//- Sidebar Component
+.hamburger
+  i.fas.fa-bars
+
+.sidebar
+  .logo MWF
+  ul.menu
+    li(data-roles='manager')
+      a.active(href='dashboard.html')
+        i.fa-solid.fa-gauge-high
+        span Dashboard
+    li(data-roles='manager sales')
+      a(href='product.html')
+        i.fas.fa-box
+        span Products
+    li(data-roles='manager sales')
+      a(href='sales.html')
+        i.fas.fa-dollar-sign
+        span Sales
+    li(data-roles='manager sales')
+      a(href='raw-materials.html')
+        i.fas.fa-cubes
+        span Raw Materials
+    li(data-roles='manager sales')
+      a(href='suppliers.html')
+        i.fas.fa-truck
+        span Suppliers
+    li(data-roles='manager sales delivery')
+      a(href='delivery.html')
+        i.fas.fa-route
+        span Delivery
+    li(data-roles='manager')
+      a(href='todo.html')
+        i.fas.fa-list
+        span To-Do
+    li(data-roles='manager')
+      a(href='reports.html')
+        i.fas.fa-file-alt
+        span Reports
+    li(data-roles='manager')
+      a(href='employees.html')
+        i.fas.fa-user
+        span Employees
+    li.logout
+      a(href='log-out.html')
+        i.fas.fa-sign-out-alt
+        span Logout

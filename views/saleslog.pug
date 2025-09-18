@@ -1,0 +1,33 @@
+doctype html
+head
+  meta(charset='UTF-8')
+  meta(name='viewport' content='width=device-width, initial-scale=1')
+  title Sale Registration
+  link(rel='stylesheet' href='css/saleslog.css')
+  script(defer='' src='script.js')
+.container
+  h1 Register a Sale
+  form#saleForm(action='/sales' method='post' novalidate='')
+    label(for='saleId') Sale ID
+    input#saleId(type='text' name='saleId' placeholder='Enter sale reference or ID' required='')
+    #saleIdError.error
+    label(for='saleDate') Date of Sale
+    input#saleDate(type='date' name='saleDate' required='')
+    #saleDateError.error
+    label(for='customerName') Customer Name
+    input#customerName(type='text' name='customerName' placeholder="Enter customer's name" required='')
+    #customerNameError.error
+    label(for='productSold') Product Sold
+    input#productSold(type='text' name='productSold' placeholder='Enter product name' required='')
+    #productSoldError.error
+    label(for='quantity') Quantity
+    input#quantity(type='number' name='quantity' placeholder='Enter quantity' min='1' required='')
+    #quantityError.error
+    label(for='price') Price (per unit)
+    input#price(type='number' name='price' placeholder='Enter price per unit' min='0' step='0.01' required='')
+    //- #priceError.error
+    //- label(for='salesperson') Salesperson Name
+    //- input#salesperson(type='text' name='salesperson' placeholder="Enter salesperson's name" required='')
+    #salespersonError.error
+    button(type='submit') Register Sale
+    #successMessage.success-message(style='display:none;') Sale registered successfully!

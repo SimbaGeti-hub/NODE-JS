@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manager Registration</title>
+  <link rel="stylesheet" href="../css/manager.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Manager Registration</h1>
+    <form id="managerForm" novalidate>
+      <div class="form-group">
+        <label for="managerName">Full Name</label>
+        <input type="text" id="managerName" name="managerName" required />
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="managerEmail">Email</label>
+        <input type="email" id="managerEmail" name="managerEmail" required />
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="managerPhone">Phone Number</label>
+        <input type="tel" id="managerPhone" name="managerPhone" pattern="^\+?\d{7,15}$" required />
+        <span class="error-msg">Format: +1234567890</span>
+      </div>
+      <div class="form-group">
+        <label for="managerDept">Department</label>
+        <input type="text" id="managerDept" name="managerDept" required />
+        <span class="error-msg"></span>
+      </div>
+      <button type="submit" id="submitBtn">Register Manager</button>
+      <button type="button" id="cancelEditBtn" class="hidden">Cancel Edit</button>
+    </form>
+
+    <section class="table-section">
+      <h2>Registered Managers</h2>
+      <table id="managerTable">
+        <thead>
+          <tr>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Phone Number</th>
+            <th>Department</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Registered managers will appear here -->
+        </tbody>
+      </table>
+    </section>
+  </div>
+  <script src="../js/manager.js"></script>
+</body>
+</html>

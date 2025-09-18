@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sales Registration</title>
+  <link rel="stylesheet" href="../public/css/salesRegistration.css" />
+</head>
+<body>
+
+  <h2>Sales Registration</h2>
+
+  <form id="salesForm">
+    <label for="salesAgent">Sales Agent:</label>
+    <select id="salesAgent" name="salesAgent" required>
+      <option value="">Select Sales Agent</option>
+    </select>
+    
+    <label for="stockItem">Stock Item:</label>
+    <select id="stockItem" name="stockItem" required>
+      <option value="">Select Stock Item</option>
+    </select>
+    
+    <label for="quantitySold">Quantity Sold:</label>
+    <input id="quantitySold" name="quantitySold" type="number" min="1" required />
+    
+    <button type="submit">Register Sale</button>
+  </form>
+
+  <script src="../public/js/salesRegistration.js"></script>
+  
+</body>
+</html>

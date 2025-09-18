@@ -1,0 +1,32 @@
+doctype html
+head
+  meta(charset='UTF-8')
+  meta(name='viewport' content='width=device-width, initial-scale=1')
+  title Manager &amp; Sales Agent Registration
+  link(rel='stylesheet' href='css/manager-and-agent.css')
+.container
+  h1 Log In
+  form#userForm(action='/logIn2' method='post')
+    
+    .form-group
+      label(for='email') Email Address
+      input#email(type='email' name='email' required='')
+      span.error-msg 
+     
+      .form-group
+      label(for='password') password
+      input#fullName(type='password' name='password' required='')
+      span.error-msg 
+
+    button(type='submit') log In
+  section.table-section
+    h2 Registered Users
+    table#usersTable
+      thead
+        tr
+          th Full Name
+          th Email
+          th Phone
+          th Role
+      tbody
+        // Registered users appear here

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sale Registration</title>
+  <link rel="stylesheet" href="../public/css/saleslog.css" />
+  <!-- <script defer src="script.js"></script> -->
+</head>
+<body>
+  <div class="container">
+    <h1>Register a Sale</h1>
+    <form id="saleForm" novalidate>
+      <label for="saleId">Sale ID</label>
+      <input type="text" id="saleId" name="saleId" placeholder="Enter sale reference or ID" required />
+      <div class="error" id="saleIdError"></div>
+
+      <label for="saleDate">Date of Sale</label>
+      <input type="date" id="saleDate" name="saleDate" required />
+      <div class="error" id="saleDateError"></div>
+
+      <label for="customerName">Customer Name</label>
+      <input type="text" id="customerName" name="customerName" placeholder="Enter customer's name" required />
+      <div class="error" id="customerNameError"></div>
+
+      <label for="productSold">Product Sold</label>
+      <input type="text" id="productSold" name="productSold" placeholder="Enter product name" required />
+      <div class="error" id="productSoldError"></div>
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" name="quantity" placeholder="Enter quantity" min="1" required />
+      <div class="error" id="quantityError"></div>
+
+      <label for="price">Price (per unit)</label>
+      <input type="number" id="price" name="price" placeholder="Enter price per unit" min="0" step="0.01" required />
+      <div class="error" id="priceError"></div>
+
+      <label for="salesperson">Salesperson Name</label>
+      <input type="text" id="salesperson" name="salesperson" placeholder="Enter salesperson's name" required />
+      <div class="error" id="salespersonError"></div>
+
+      <button type="submit">Register Sale</button>
+
+      <div class="success-message" id="successMessage" style="display:none;">Sale registered successfully!</div>
+    </form>
+  </div>
+  <script src="../public/js/saleslog.js"></script>
+</body>
+</html>

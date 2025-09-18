@@ -1,0 +1,26 @@
+doctype html
+head
+  meta(charset='UTF-8')
+  meta(name='viewport' content='width=device-width, initial-scale=1')
+  title Stock Registration
+  link(rel='stylesheet' href='css/stock2.css')
+.container
+  h1 Edit Stock Form
+  form#stockForm(action=`/editstock/${item._id}?method=PUT` method='post')
+    .form-group
+      label(for='itemName') Stock Item Name
+      input#itemName(type='text' name='itemName', value=`${item.itemName}`, required='')
+      span.error-msg Enter the stock item name
+    .form-group
+      label(for='category') Category
+      input#category(type='text' name='category', value=`${item.category}`, required='')
+      span.error-msg Enter the stock category
+    .form-group
+      label(for='quantity') Quantity
+      input#quantity(type='number' name='quantity', value=`${item.quantity}`, min='1' required='')
+      span.error-msg Quantity must be at least 1
+    .form-group
+      label(for='unitPrice') Unit Price (USD)
+      input#unitPrice(type='number' name='unitPrice', value=`${item.unitPrice}`, step='0.01' min='0.01' required='')
+      span.error-msg Price must be at least 0.01 USD
+    button(type='submit') update Stock

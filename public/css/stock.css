@@ -1,0 +1,133 @@
+/* Basic reset and styling consistent with other forms */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background: #f7f9fb;
+  padding: 20px;
+  color: #2c3e50;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+  background: #ffffff;
+  padding: 25px 35px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+  color: #1a5276;
+}
+
+form {
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  position: relative;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1.5px solid #cbd3da;
+  border-radius: 4px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1a5276;
+}
+
+.error-msg {
+  color: #e74c3c;
+  font-size: 12px;
+  margin-top: 2px;
+  display: none;
+  position: absolute;
+  bottom: -18px;
+  left: 0;
+}
+
+input:invalid + .error-msg {
+  display: block;
+}
+
+button {
+  background-color: #1a5276;
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s ease;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  background-color: #154360;
+}
+
+button.hidden {
+  display: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #dde5ea;
+  vertical-align: middle;
+}
+
+th {
+  background-color: #d0e4f5;
+  font-weight: 700;
+  color: #0e3a5f;
+}
+
+.action-btn {
+  background-color: #1a5276;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  margin-right: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.action-btn:hover {
+  background-color: #154360;
+}
+
+.action-btn.delete {
+  background-color: #c0392b;
+}
+
+.action-btn.delete:hover {
+  background-color: #7f1d13;
+}
